@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Artisans OS</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta name="theme-color" content="#1F4E5F">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="app">
+  <main id="screen" class="screen"></main>
+  <button id="fab-copilot" class="fab" data-testid="btn-copilot" data-action="navigate" data-href="#/assistant" aria-label="Assistant"></button>
+  <nav id="tabbar" class="tabbar"></nav>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <div id="modal-root"></div>
+</div>
+<script src="data.js"></script>
+<script src="dates.js"></script>
+<script src="money.js"></script>
+<script src="parser.js"></script>
+<script src="store.js"></script>
+<script src="copilot.js"></script>
+<script src="icons.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
